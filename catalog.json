@@ -1,7 +1,61 @@
 {
   "catalogVersion": "1.0",
-  "lastUpdated": "2026-11-29T08:58:26.6795816+00:00",
+  "lastUpdated": "2026-11-29T09:30:42.9464531+00:00",
   "games": [
+    {
+      "id": "gps2026-ar",
+      "slug": "gps2026-ar",
+      "gameTitle": "Geo-Political Simulator 2026 Edition",
+      "alternateTitles": [
+        "\u062A\u0639\u0631\u064A\u0628 Geo-Political Simulator 2026",
+        "Geo-Political Simulator 2026 Arabic Translation"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "translationVersion": "0.1.14",
+      "gameVersion": "Steam Build 25545769",
+      "coverImageUrl": "https://ishak10123.github.io/Simsima-content/rooms/gps2026-ar/cover.png",
+      "summary": "\u062A\u0639\u0631\u064A\u0628 \u0642\u0648\u0627\u0626\u0645 Geo-Political Simulator 2026 \u0648\u0646\u0635\u0648\u0635\u0647\u0627 \u0645\u0639 \u0645\u062B\u0628\u0651\u062A Simsima \u0627\u0644\u062A\u0644\u0642\u0627\u0626\u064A.",
+      "description": "\u062A\u0637\u0628\u0651\u0642 \u0627\u0644\u062D\u0632\u0645\u0629 \u0631\u0642\u0639 46 \u062C\u062F\u0648\u0644\u064B\u0627 \u0639\u0631\u0628\u064A\u064B\u0627 \u0641\u064A dat_10 \u0648dat_11\u060C \u0645\u0646\u0647\u0627 \u0625\u0635\u0644\u0627\u062D\u0627 \u062C\u062F\u0648\u0644\u064A \u0627\u0644\u0648\u0627\u062C\u0647\u0629\u060C \u0648\u062A\u062B\u0628\u0651\u062A \u0645\u0644\u0641\u0651\u064A \u0627\u0644\u062E\u0637 \u0645\u0646 0.1.12. \u064A\u062F\u0639\u0645 Simsima \u0627\u0644\u0627\u0643\u062A\u0634\u0627\u0641 \u0627\u0644\u062A\u0644\u0642\u0627\u0626\u064A \u0639\u0628\u0631 Steam \u0648\u0627\u062E\u062A\u064A\u0627\u0631 \u0627\u0644\u0645\u0633\u0627\u0631 \u0648\u0627\u0644\u0627\u0633\u062A\u0631\u062C\u0627\u0639 \u0648\u0627\u0644\u062A\u0631\u0642\u064A\u0629 \u0645\u0646 0.1.13.",
+      "releaseDate": "2026-11-28",
+      "fileSize": 17776858,
+      "status": "published",
+      "package": {
+        "url": "https://github.com/ishak10123/Simsima-content/releases/download/gps2026-ar-v0.1.14/gps2026-ar-v0.1.14.zip",
+        "fileName": "gps2026-ar-v0.1.14.zip",
+        "archiveType": "zip",
+        "size": 17776858,
+        "checksum": "sha256:36d537e4be325405e7b9c59a3f579db6c8f35ac6f8bc8228521bd9f4865bf996",
+        "encryption": {
+          "scheme": "zip-aes256-v1",
+          "keyId": "frostpunk-lab-v1"
+        }
+      },
+      "installer": {
+        "kind": "bat",
+        "entryFile": "Run_Simsima.vbs",
+        "requiresAdmin": false,
+        "launchMode": "extract_then_run",
+        "arguments": [],
+        "workingDirectory": "",
+        "supportsManualPath": false,
+        "manualPathRequired": false,
+        "cleanupOnSuccess": false,
+        "selfManagedUi": true
+      },
+      "instructions": {
+        "shortText": "\u0623\u063A\u0644\u0642 \u0627\u0644\u0644\u0639\u0628\u0629\u060C \u062B\u0645 \u0634\u063A\u0651\u0644 \u0627\u0644\u0645\u062B\u0628\u0651\u062A \u0648\u0627\u062E\u062A\u0631 \u00AB\u062A\u062B\u0628\u064A\u062A \u062A\u0644\u0642\u0627\u0626\u064A\u00BB\u060C \u0623\u0648 \u062D\u062F\u062F \u0645\u0644\u0641 _start.exe \u0639\u0628\u0631 \u00AB\u0645\u0633\u0627\u0631 \u064A\u062F\u0648\u064A\u00BB.",
+        "detailedText": "\u0628\u0639\u062F \u0627\u0644\u062A\u062B\u0628\u064A\u062A\u060C \u0627\u0641\u062A\u062D \u0627\u0644\u0644\u0639\u0628\u0629 \u0628\u0627\u0644\u0644\u063A\u0629 English \u0644\u0639\u0631\u0636 \u0627\u0644\u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629 \u0648\u0627\u0644\u0646\u0635\u0648\u0635 \u0627\u0644\u0645\u062A\u0631\u062C\u0645\u0629 \u0628\u0627\u0644\u0639\u0631\u0628\u064A\u0629. \u0644\u0625\u0639\u0627\u062F\u0629 \u0627\u0644\u0645\u0644\u0641\u0627\u062A \u0627\u0644\u0623\u0635\u0644\u064A\u0629\u060C \u0627\u0633\u062A\u062E\u062F\u0645 \u0632\u0631 \u00AB\u0625\u0644\u063A\u0627\u0621 \u0627\u0644\u062A\u062B\u0628\u064A\u062A / \u0627\u0633\u062A\u0631\u062C\u0627\u0639\u00BB.",
+        "screenshots": []
+      },
+      "publishing": {
+        "status": "published",
+        "channels": [
+          "app"
+        ]
+      }
+    },
     {
       "id": "keep-driving-ar",
       "slug": "keep-driving-ar",
