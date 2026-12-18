@@ -9,20 +9,24 @@
   "platforms": [
     "windows"
   ],
-  "translationVersion": "0.2.4",
-  "gameVersion": "unknown",
+  "translationVersion": "0.3.3",
+  "gameVersion": "1.1.0.106683 (Steam Build 27199634)",
   "coverImageUrl": "https://ishak10123.github.io/Simsima-content/rooms/palworld-ar/cover.png",
-  "summary": "تعريب Palworld 0.2.4 المصحح لنسختي Steam وXbox PC / Game Pass.",
-  "description": "يصحح الإصدار 0.2.4 بنية ZIP ليجد Simsima ملف التشغيل مباشرة بعد فك الحزمة. تبقى حمولتا Steam وXbox المختبرتان دون تغيير: ملف PAK لنسخة Steam وملفات IoStore لنسخة Xbox. يعمل التعريب عبر مسار اللغة الإنجليزية دون تغيير لغة Windows، مع تثبيت وإلغاء تثبيت ونسخ احتياطي مستقل لكل منصة.",
-  "releaseDate": "2026-08-10",
-  "fileSize": 22341363,
+  "summary": "\u062A\u0639\u0631\u064A\u0628 Palworld \u0627\u0644\u0645\u0648\u062D\u062F \u0628\u0625\u0635\u062F\u0627\u0631 0.3.3 (\u0645\u0628\u0646\u064A \u0639\u0644\u0649 0.3.2) \u0644\u0645\u0646\u0635\u062A\u064A Steam \u0648Xbox PC / Game Pass.",
+  "description": "\u062D\u0632\u0645\u0629 \u062A\u0639\u0631\u064A\u0628 Palworld \u0627\u0644\u0639\u0631\u0628\u064A\u0629 \u0627\u0644\u0645\u0648\u062D\u062F\u0629 \u0628\u0625\u0635\u062F\u0627\u0631 0.3.3 \u0627\u0644\u0645\u062A\u0648\u0627\u0641\u0642\u0629 \u0645\u0639 \u062A\u062D\u062F\u064A\u062B 1.1.0.106683 (Steam Build 27199634). \u062A\u062A\u0636\u0645\u0646 15,638 \u0645\u0642\u0637\u0639\u064B\u0627 \u0645\u0639\u062A\u0645\u062F\u064B\u0627 \u0648\u062A\u0635\u062D\u064A\u062D\u0627\u062A PW-FIX-021\u060C \u0648\u062A\u062E\u062A\u0627\u0631 \u062D\u0645\u0648\u0644\u0629 Steam \u0623\u0648 Xbox \u062A\u0644\u0642\u0627\u0626\u064A\u064B\u0627 \u0648\u0641\u0642 \u0627\u0644\u0645\u0646\u0635\u0629 \u0627\u0644\u0645\u062D\u062F\u062F\u0629 \u0639\u0628\u0631 \u062E\u0627\u0646\u0629 \u0627\u0644\u0644\u063A\u0629 \u0627\u0644\u0625\u0646\u062C\u0644\u064A\u0632\u064A\u0629 \u062F\u0648\u0646 \u062A\u063A\u064A\u064A\u0631 \u0644\u063A\u0629 Windows.",
+  "releaseDate": "2026-12-18",
+  "fileSize": 24538967,
   "status": "published",
   "package": {
-    "url": "https://github.com/ishak10123/Simsima-content/releases/download/palworld-ar-v0.2.4/palworld-ar-v0.2.4.zip",
-    "fileName": "palworld-ar-v0.2.4.zip",
+    "url": "https://github.com/ishak10123/Simsima-content/releases/download/palworld-ar-v0.3.3/palworld-ar-v0.3.3.zip",
+    "fileName": "palworld-ar-v0.3.3.zip",
     "archiveType": "zip",
-    "size": 22341363,
-    "checksum": "sha256:632bb0ce97e76ba5e6f6c7b651b122d5779b2bfdeac1430f757c6965dce7cc03"
+    "size": 24538967,
+    "checksum": "sha256:8f8f759dd02f4dc3d8e10c46f030664b26d4e6f6f09c9020b4a54f14710455d9",
+    "encryption": {
+      "scheme": "zip-aes256-v1",
+      "keyId": "frostpunk-lab-v1"
+    }
   },
   "installer": {
     "kind": "bat",
@@ -37,8 +41,8 @@
     "selfManagedUi": true
   },
   "instructions": {
-    "shortText": "اختر Steam أو Xbox PC / Game Pass من واجهة الحزمة، ثم ثبّت النسخة المحددة تلقائيا أو عبر مسار يدوي.",
-    "detailedText": "لنسخة Steam اختر Palworld.exe أو ملف Win64. لنسخة Xbox اختر MicrosoftGame.config أو gamelaunchhelper.exe أو ملفا من جذر اللعبة. يعمل التعريب عبر اللغة الإنجليزية تلقائيا ولا تحتاج إلى تغيير لغة اللعبة أو Windows. يمكن إلغاء التثبيت واستعادة النسخة السابقة من الواجهة نفسها.",
+    "shortText": "\u062A\u0623\u0643\u062F \u0645\u0646 \u062A\u0648\u0627\u0641\u0642 \u0646\u0633\u062E\u0629 \u0627\u0644\u0644\u0639\u0628\u0629 (1.1.0.106683 / Steam Build 27199634) \u0648\u0623\u063A\u0644\u0642\u0647\u0627\u060C \u062B\u0645 \u0627\u0636\u063A\u0637 \u00AB\u062A\u0646\u0632\u064A\u0644 \u0648\u0641\u062A\u062D \u0648\u0627\u062C\u0647\u0629 \u0627\u0644\u062A\u062B\u0628\u064A\u062A\u00BB \u0648\u0627\u062E\u062A\u0631 Steam \u0623\u0648 Xbox PC / Game Pass.",
+    "detailedText": "\u0623\u063A\u0644\u0642 \u0644\u0639\u0628\u0629 Palworld \u062B\u0645 \u0627\u0636\u063A\u0637 \u00AB\u062A\u0646\u0632\u064A\u0644 \u0648\u0641\u062A\u062D \u0648\u0627\u062C\u0647\u0629 \u0627\u0644\u062A\u062B\u0628\u064A\u062A\u00BB\u060C \u0648\u0627\u062E\u062A\u0631 \u0645\u0646\u0635\u062A\u0643 (Steam \u0623\u0648 Xbox PC / Game Pass)\u060C \u062B\u0645 \u0627\u0636\u063A\u0637 \u00AB\u062A\u062B\u0628\u064A\u062A \u062A\u0644\u0642\u0627\u0626\u064A\u00BB \u0623\u0648 \u062D\u062F\u062F \u0645\u062C\u0644\u062F \u0627\u0644\u0644\u0639\u0628\u0629 \u064A\u062F\u0648\u064A\u064B\u0627. \u0644\u0646\u0633\u062E\u0629 Steam \u0627\u062E\u062A\u0631 Palworld.exe \u0623\u0648 \u0645\u062C\u0644\u062F Win64. \u0644\u0646\u0633\u062E\u0629 Xbox \u0627\u062E\u062A\u0631 MicrosoftGame.config \u0623\u0648 gamelaunchhelper.exe \u0623\u0648 \u062C\u0630\u0631 \u0627\u0644\u0644\u0639\u0628\u0629. \u062A\u0639\u0645\u0644 \u0627\u0644\u0639\u0631\u0628\u064A\u0629 \u0645\u0628\u0627\u0634\u0631\u0629 \u0639\u0628\u0631 \u062E\u0627\u0646\u0629 \u0627\u0644\u0644\u063A\u0629 \u0627\u0644\u0625\u0646\u062C\u0644\u064A\u0632\u064A\u0629 \u062F\u0648\u0646 \u062A\u063A\u064A\u064A\u0631 \u0644\u063A\u0629 Windows\u060C \u0648\u064A\u0645\u0643\u0646\u0643 \u0625\u0632\u0627\u0644\u0629 \u0627\u0644\u062A\u0639\u0631\u064A\u0628 \u0648\u0627\u0633\u062A\u0639\u0627\u062F\u0629 \u0627\u0644\u0645\u0644\u0641\u0627\u062A \u0627\u0644\u0633\u0627\u0628\u0642\u0629 \u0645\u0646 \u0627\u0644\u0648\u0627\u062C\u0647\u0629 \u0646\u0641\u0633\u0647\u0627.",
     "screenshots": []
   },
   "publishing": {
